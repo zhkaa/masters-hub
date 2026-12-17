@@ -1,0 +1,6 @@
+.container {
+  width: 100%;
+  max-width: calc(1240px + 2 * var(--gutter));
+  padding-inline: var(--gutter);
+  margin-inline: auto;
+}

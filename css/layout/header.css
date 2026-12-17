@@ -1,0 +1,120 @@
+.header {
+  position: absolute;
+  inset: 23px 0 auto;
+  z-index: 20;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: calc(1237px + 2 * var(--gutter));
+  min-height: 77px;
+  padding-inline: var(--gutter);
+  margin-inline: auto;
+}
+
+.header__menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 880px;
+}
+
+.nav {
+  display: flex;
+  gap: 41px;
+}
+
+.nav__link {
+  color: var(--neutral-800);
+  transition: color 0.2s;
+}
+
+.nav__link:hover {
+  color: var(--primary-500);
+}
+
+.burger {
+  display: none;
+}
+
+@media (max-width: 1200px) {
+  .header__menu {
+    width: auto;
+    gap: 32px;
+  }
+
+  .nav {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    top: 8px;
+  }
+
+  .burger {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-content: center;
+    gap: 8px;
+    width: 48px;
+    height: 48px;
+    background: var(--white);
+    border-radius: 50%;
+  }
+
+  .burger__line {
+    width: 20px;
+    height: 2px;
+    background: var(--primary-900);
+    transition: transform 0.3s var(--ease);
+  }
+
+  .burger[aria-expanded="true"] .burger__line:first-child {
+    transform: translateY(5px) rotate(45deg);
+  }
+
+  .burger[aria-expanded="true"] .burger__line:last-child {
+    transform: translateY(-5px) rotate(-45deg);
+  }
+
+  .header__menu {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    padding: 96px var(--gutter) 40px;
+    overflow-y: auto;
+    visibility: hidden;
+    background: var(--white) url("../../assets/decor/gradient-hero.webp") center top / 100% 60% no-repeat;
+    opacity: 0;
+    transition: opacity 0.25s, visibility 0.25s;
+  }
+
+  .header__menu.is-open {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .nav__link {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 500;
+  }
+
+  .menu-open {
+    overflow: hidden;
+  }
+}

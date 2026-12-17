@@ -1,0 +1,92 @@
+.master-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 242px;
+  padding: 23px 15px;
+  text-align: center;
+  background: var(--white);
+  border: 1px solid var(--neutral-50);
+  border-radius: var(--radius-card);
+  transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.master-card__photo {
+  position: relative;
+  width: 64px;
+  height: 64px;
+}
+
+.master-card__online {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+}
+
+.master-card__rating {
+  display: flex;
+  align-items: center;
+  height: 21px;
+  margin-top: 7px;
+  font-size: 0.875rem;
+  color: var(--neutral-800);
+}
+
+.master-card__rating img {
+  margin-right: 10px;
+}
+
+.master-card__rating b {
+  margin-right: 4px;
+  font-weight: 600;
+}
+
+.master-card__rating small {
+  font-size: 0.75rem;
+}
+
+.master-card__name {
+  margin-top: 7px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 30px;
+  color: var(--neutral-900);
+}
+
+.master-card__role {
+  font-size: 0.75rem;
+  line-height: 18px;
+  color: var(--neutral-500);
+}
+
+.master-card__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  margin-top: 21px;
+}
+
+.chip {
+  padding: 3px 11px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 18px;
+  color: var(--neutral-700);
+  border: 1px solid var(--neutral-50);
+  border-radius: var(--radius-pill);
+  transition: border-color 0.3s;
+}
+
+/* Highlighted state from the design: one card by default, any card on hover */
+.master-card:hover,
+.masters__grid:not(:hover) .master-card.is-active {
+  background: var(--primary-50);
+  border-color: var(--primary-200);
+  box-shadow: var(--shadow-card);
+}
+
+.master-card:hover .chip,
+.masters__grid:not(:hover) .master-card.is-active .chip {
+  border-color: var(--primary-200);
+}

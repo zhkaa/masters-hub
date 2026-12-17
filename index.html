@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Masters Hub – Showcase Your Mastery. Get Connected</title>
+    <meta name="description" content="Create your profile, showcase your skills, and let employers find you.">
+    <meta name="theme-color" content="#0066ff">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/components/menu.js" defer></script>
+    <script src="js/components/marquee.js" defer></script>
+    <script src="js/components/tabs.js" defer></script>
+    <script src="js/components/slider.js" defer></script>
+    <script src="js/components/player.js" defer></script>
+    <script src="js/components/testimonials.js" defer></script>
+    <script src="js/components/accordion.js" defer></script>
+    <script src="js/components/forms.js" defer></script>
+  </head>
+  <body id="top">
+    <svg class="sprite" aria-hidden="true">
+      <symbol id="i-developer" viewBox="0 0 24 24" fill="none"><path d="M6 10H8C9.10457 10 10 9.10457 10 8V6C10 4.89543 9.10457 4 8 4H6C4.89543 4 4 4.89543 4 6V8C4 9.10457 4.89543 10 6 10ZM16 10H18C19.1046 10 20 9.10457 20 8V6C20 4.89543 19.1046 4 18 4H16C14.8954 4 14 4.89543 14 6V8C14 9.10457 14.8954 10 16 10ZM6 20H8C9.10457 20 10 19.1046 10 18V16C10 14.8954 9.10457 14 8 14H6C4.89543 14 4 14.8954 4 16V18C4 19.1046 4.89543 20 6 20ZM16 20H18C19.1046 20 20 19.1046 20 18V16C20 14.8954 19.1046 14 18 14H16C14.8954 14 14 14.8954 14 16V18C14 19.1046 14.8954 20 16 20Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></symbol>
+      <symbol id="i-ui-designer" viewBox="0 0 24 24" fill="none"><path d="M5 8H19C19.5523 8 20 7.55228 20 7V5C20 4.44772 19.5523 4 19 4H5C4.44772 4 4 4.44772 4 5V7C4 7.55228 4.44772 8 5 8ZM5 20H11C11.5523 20 12 19.5523 12 19V13C12 12.4477 11.5523 12 11 12H5C4.44772 12 4 12.4477 4 13V19C4 19.5523 4.44772 20 5 20ZM17 20H19C19.5523 20 20 19.5523 20 19V13C20 12.4477 19.5523 12 19 12H17C16.4477 12 16 12.4477 16 13V19C16 19.5523 16.4477 20 17 20Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></symbol>
+      <symbol id="i-project-manager" viewBox="0 0 24 24" fill="none"><path d="M16 8V16M12 11V16M8 14V16M6 20H18C19.1046 20 20 19.1046 20 18V6C20 4.89543 19.1046 4 18 4H6C4.89543 4 4 4.89543 4 6V18C4 19.1046 4.89543 20 6 20Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></symbol>
+      <symbol id="i-designer" viewBox="0 0 24 24" fill="none"><path d="M5 3V7M3 5H7M6 17V21M4 19H8M13 3L15.2857 9.85714L21 12L15.2857 14.1429L13 21L10.7143 14.1429L5 12L10.7143 9.85714L13 3Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></symbol>
+      <symbol id="i-accountant" viewBox="0 0 24 24" fill="none"><path d="M14.0322 9.49153C14.3036 9.80439 14.7773 9.83794 15.0902 9.56648C15.403 9.29501 15.4366 8.82132 15.1651 8.50847L14.5987 9L14.0322 9.49153ZM9.96784 14.5085C9.69638 14.1956 9.22269 14.1621 8.90983 14.4335C8.59698 14.705 8.56342 15.1787 8.83489 15.4915L9.40137 15L9.96784 14.5085ZM12.75 7C12.75 6.58579 12.4142 6.25 12 6.25C11.5858 6.25 11.25 6.58579 11.25 7H12H12.75ZM11.25 17C11.25 17.4142 11.5858 17.75 12 17.75C12.4142 17.75 12.75 17.4142 12.75 17L12 17L11.25 17ZM21 12H20.25C20.25 16.5563 16.5563 20.25 12 20.25V21V21.75C17.3848 21.75 21.75 17.3848 21.75 12H21ZM12 21V20.25C7.44365 20.25 3.75 16.5563 3.75 12H3H2.25C2.25 17.3848 6.61522 21.75 12 21.75V21ZM3 12H3.75C3.75 7.44365 7.44365 3.75 12 3.75V3V2.25C6.61522 2.25 2.25 6.61522 2.25 12H3ZM12 3V3.75C16.5563 3.75 20.25 7.44365 20.25 12H21H21.75C21.75 6.61522 17.3848 2.25 12 2.25V3ZM12 12V11.25C11.299 11.25 10.6983 11.0592 10.2947 10.7902C9.8859 10.5176 9.75 10.2235 9.75 10H9H8.25C8.25 10.8811 8.78567 11.5869 9.46265 12.0383C10.1449 12.4931 11.0442 12.75 12 12.75V12ZM9 10H9.75C9.75 9.7765 9.8859 9.48236 10.2947 9.20982C10.6983 8.94078 11.299 8.75 12 8.75V8V7.25C11.0442 7.25 10.1449 7.50693 9.46265 7.96175C8.78567 8.41307 8.25 9.11893 8.25 10H9ZM12 8V8.75C12.9554 8.75 13.6923 9.09978 14.0322 9.49153L14.5987 9L15.1651 8.50847C14.4676 7.70461 13.2654 7.25 12 7.25V8ZM12 12V12.75C12.701 12.75 13.3017 12.9408 13.7053 13.2098C14.1141 13.4824 14.25 13.7765 14.25 14H15H15.75C15.75 13.1189 15.2143 12.4131 14.5374 11.9617C13.8551 11.5069 12.9558 11.25 12 11.25V12ZM12 7H11.25V8H12H12.75V7H12ZM12 16L11.25 16L11.25 17L12 17L12.75 17L12.75 16L12 16ZM12 16L12 15.25C11.0446 15.25 10.3078 14.9002 9.96784 14.5085L9.40137 15L8.83489 15.4915C9.53239 16.2954 10.7346 16.75 12 16.75L12 16ZM15 14H14.25C14.25 14.2235 14.1141 14.5176 13.7053 14.7902C13.3018 15.0592 12.701 15.25 12 15.25V16V16.75C12.9559 16.75 13.8551 16.4931 14.5374 16.0383C15.2143 15.5869 15.75 14.8811 15.75 14H15ZM12 8L11.25 8L11.25 16L12 16L12.75 16L12.75 8L12 8Z" fill="currentColor"/></symbol>
+      <symbol id="i-human-resource" viewBox="0 0 24 24" fill="none"><path d="M18 9V12M18 12V15M18 12H21M18 12H15M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7ZM3 20C3 16.6863 5.68629 14 9 14C12.3137 14 15 16.6863 15 20V21H3V20Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></symbol>
+      <symbol id="i-marketing" viewBox="0 0 24 24" fill="none"><path d="M19 11H5M19 11C20.1046 11 21 11.8954 21 13V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V13C3 11.8954 3.89543 11 5 11M19 11V9C19 7.89543 18.1046 7 17 7M5 11V9C5 7.89543 5.89543 7 7 7M7 7V5C7 3.89543 7.89543 3 9 3H15C16.1046 3 17 3.89543 17 5V7M7 7H17" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 16 15.556" fill="none"><path d="M3.828 6.778H16V8.778H3.828L9.192 14.142L7.778 15.556L0 7.778L7.778 0L9.192 1.414L3.828 6.778Z" fill="currentColor"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 16 15.556" fill="none"><path d="M12.172 6.778L6.808 1.414L8.222 0L16 7.778L8.222 15.556L6.808 14.142L12.172 8.778H0V6.778H12.172Z" fill="currentColor"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 12.021 12.021" fill="none"><path d="M10.021 3.414L1.414 12.021L0 10.607L8.606 2H1.021V0H12.021V11H10.021V3.414V3.414Z" fill="currentColor"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24" fill="none"><path d="M7.5241 19.0621C6.85783 19.4721 6 18.9928 6 18.2104V5.78956C6 5.00724 6.85783 4.52789 7.5241 4.93791L17.6161 11.1483C18.2506 11.5388 18.2506 12.4612 17.6161 12.8517L7.5241 19.0621Z" stroke-width="2" stroke-linejoin="round" stroke="currentColor"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24.0117 24" fill="none"><path d="M11.617 4.39614C11.6906 3.94949 12.3328 3.94949 12.4064 4.39614L13.3793 10.3027C13.4072 10.4719 13.5398 10.6045 13.709 10.6324L19.6156 11.6053C20.0622 11.6789 20.0622 12.3211 19.6156 12.3947L13.709 13.3676C13.5398 13.3955 13.4072 13.5281 13.3793 13.6973L12.4064 19.6039C12.3328 20.0505 11.6906 20.0505 11.617 19.6039L10.6441 13.6973C10.6163 13.5281 10.4837 13.3955 10.3145 13.3676L4.40786 12.3947C3.96121 12.3211 3.96121 11.6789 4.40786 11.6053L10.3145 10.6324C10.4836 10.6045 10.6163 10.4719 10.6441 10.3027L11.617 4.39614Z" fill="currentColor"/></symbol>
+      <symbol id="i-logo" viewBox="0 0 315 140" fill="currentColor"><path d="M0 0h43l27 92L98 0h42v140h-33V57L84 140H57L33 57v83H0V72l30-34H0zM158 0h33v54h40V0h34v140h-34V80h-32l-41 34zM158 124l33-35v51h-33zM283 108h32v32h-32z"/></symbol>
+    </svg>
+
+    <header class="header">
+      <div class="header__inner">
+        <a class="logo" href="#top" aria-label="Masters Hub, home">
+          <svg class="logo__mark" aria-hidden="true"><use href="#i-logo"></use></svg>
+          <span class="logo__name">Masters Hub</span>
+        </a>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav" data-burger>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+        <div class="header__menu" id="nav" data-nav>
+          <nav aria-label="Main">
+            <ul class="nav">
+              <li><a class="nav__link" href="#features">Create Resume</a></li>
+              <li><a class="nav__link" href="#masters">Skillset</a></li>
+              <li><a class="nav__link" href="#clients">Partnered Job Board</a></li>
+              <li><a class="nav__link" href="#contact">Contact Us</a></li>
+            </ul>
+          </nav>
+          <a class="pill-button pill-button--glass" href="#join">Register Now<span class="pill-button__icon"><svg class="icon" width="12.02" height="12.02" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__content">
+          <p class="hero__chip"><img src="assets/icons/job-link.svg" width="24" height="24" alt="">Your #1 Platform for Skill Sharing</p>
+          <h1 class="hero__title">Showcase Your Mastery. Get Connected</h1>
+          <p class="hero__text">Create your profile, showcase your skills, and let employers find you.</p>
+        </div>
+        <form class="search" role="search" data-form>
+          <div class="search__box">
+            <label class="field">
+              <img src="assets/icons/search.svg" width="24" height="24" alt="">
+              <span class="visually-hidden">Job title or skill</span>
+              <input class="field__control" type="search" name="query" placeholder="e.g. UX Designer" required>
+            </label>
+            <label class="field search__location">
+              <img src="assets/icons/location.svg" width="24" height="24" alt="">
+              <span class="visually-hidden">Location</span>
+              <input class="field__control" type="text" name="location" placeholder="e.g. Liverpool, USA" autocomplete="address-level2">
+            </label>
+          </div>
+          <button class="button" type="submit">Search</button>
+          <p class="form-status" role="status" data-form-status></p>
+        </form>
+        <div class="photo-strip" aria-hidden="true">
+          <ul class="photo-strip__track" data-marquee>
+            <li class="photo-strip__item photo-strip__item--orange"><img src="assets/images/hero/orange.webp" width="288" height="338" alt=""></li>
+            <li class="photo-strip__item photo-strip__item--yellow"><img src="assets/images/hero/yellow.webp" width="288" height="338" alt=""></li>
+            <li class="photo-strip__item photo-strip__item--blue"><img src="assets/images/hero/blue.webp" width="288" height="338" alt=""></li>
+            <li class="photo-strip__item photo-strip__item--green"><img src="assets/images/hero/green.webp" width="288" height="338" alt=""></li>
+            <li class="photo-strip__item photo-strip__item--orange"><img src="assets/images/hero/orange.webp" width="288" height="338" alt=""></li>
+            <li class="photo-strip__item photo-strip__item--green"><img src="assets/images/hero/green.webp" width="288" height="338" alt=""></li>
+            <li class="photo-strip__item photo-strip__item--yellow"><img src="assets/images/hero/yellow.webp" width="288" height="338" alt=""></li>
+            <li class="photo-strip__item photo-strip__item--blue"><img src="assets/images/hero/blue.webp" width="288" height="338" alt=""></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="masters" id="masters">
+        <div class="container masters__inner">
+          <div class="section-head">
+            <h2 class="title">Discover the<br>Emerging Masters</h2>
+            <p class="section-head__text">Find the best master for your company and boosts your business 10x!</p>
+          </div>
+          <div class="tabs" role="group" aria-label="Filter masters by profession">
+            <button class="tab" type="button" aria-pressed="false" data-tab="developer"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-developer"></use></svg>Developer</button>
+            <button class="tab is-active" type="button" aria-pressed="true" data-tab="ui-designer"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-ui-designer"></use></svg>UI Designer</button>
+            <button class="tab" type="button" aria-pressed="false" data-tab="project-manager"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-project-manager"></use></svg>Project Manager</button>
+            <button class="tab" type="button" aria-pressed="false" data-tab="designer"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-designer"></use></svg>Designer</button>
+            <button class="tab" type="button" aria-pressed="false" data-tab="accountant"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-accountant"></use></svg>Accountant</button>
+            <button class="tab" type="button" aria-pressed="false" data-tab="human-resource"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-human-resource"></use></svg>Human Resource</button>
+            <button class="tab" type="button" aria-pressed="false" data-tab="marketing"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-marketing"></use></svg>Marketing</button>
+          </div>
+          <ul class="masters__grid" data-masters>
+            <li class="master-card" data-tags="ui-designer developer project-manager marketing">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/zrand-hobs.webp" width="64" height="64" alt="" loading="lazy">
+                <img src="assets/icons/online.svg" width="12" height="12" alt="Online" class="master-card__online">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Zrand Hobs</h3>
+              <p class="master-card__role">Developer</p>
+              <ul class="master-card__skills">
+                <li class="chip">Gimp</li>
+                <li class="chip">Wordpress</li>
+              </ul>
+            </li>
+            <li class="master-card is-active" data-tags="ui-designer designer human-resource marketing">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/dorothy-wood.webp" width="64" height="64" alt="" loading="lazy">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Dorothy Wood</h3>
+              <p class="master-card__role">Teacher</p>
+              <ul class="master-card__skills">
+                <li class="chip">Elementor</li>
+                <li class="chip">Wix</li>
+                <li class="chip">Illustrator</li>
+              </ul>
+            </li>
+            <li class="master-card" data-tags="ui-designer designer project-manager accountant">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/timothy-baker.webp" width="64" height="64" alt="" loading="lazy">
+                <img src="assets/icons/online.svg" width="12" height="12" alt="Online" class="master-card__online">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Timothy Baker</h3>
+              <p class="master-card__role">Teacher</p>
+              <ul class="master-card__skills">
+                <li class="chip">Figma</li>
+                <li class="chip">Elementor</li>
+                <li class="chip">Wordpress</li>
+              </ul>
+            </li>
+            <li class="master-card" data-tags="ui-designer developer project-manager accountant">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/shane-pratt.webp" width="64" height="64" alt="" loading="lazy">
+                <img src="assets/icons/online.svg" width="12" height="12" alt="Online" class="master-card__online">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Shane Pratt</h3>
+              <p class="master-card__role">Developer</p>
+              <ul class="master-card__skills">
+                <li class="chip">Figma</li>
+                <li class="chip">Wordpress</li>
+                <li class="chip">Gimp</li>
+              </ul>
+            </li>
+            <li class="master-card" data-tags="ui-designer developer human-resource accountant">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/frances-washing.webp" width="64" height="64" alt="" loading="lazy">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Frances Washing</h3>
+              <p class="master-card__role">Developer</p>
+              <ul class="master-card__skills">
+                <li class="chip">Wordpress</li>
+                <li class="chip">Wix</li>
+                <li class="chip">Illustrator</li>
+              </ul>
+            </li>
+            <li class="master-card" data-tags="ui-designer developer designer human-resource">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/jason-bell.webp" width="64" height="64" alt="" loading="lazy">
+                <img src="assets/icons/online.svg" width="12" height="12" alt="Online" class="master-card__online">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Jason Bell</h3>
+              <p class="master-card__role">Web Designer</p>
+              <ul class="master-card__skills">
+                <li class="chip">Elementor</li>
+                <li class="chip">Wordpress</li>
+              </ul>
+            </li>
+            <li class="master-card" data-tags="ui-designer human-resource accountant marketing">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/kathryn-sanchez.webp" width="64" height="64" alt="" loading="lazy">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Kathryn Sanchez</h3>
+              <p class="master-card__role">Teacher</p>
+              <ul class="master-card__skills">
+                <li class="chip">Framer</li>
+                <li class="chip">Webflow</li>
+                <li class="chip">Wix</li>
+              </ul>
+            </li>
+            <li class="master-card" data-tags="ui-designer designer project-manager marketing">
+              <div class="master-card__photo">
+                <img src="assets/images/avatars/jaime-strickland.webp" width="64" height="64" alt="" loading="lazy">
+              </div>
+              <p class="master-card__rating"><img src="assets/icons/star.svg" width="15" height="15" alt=""><span class="visually-hidden">Rating </span><b>4.8</b> <small>(6)</small></p>
+              <h3 class="master-card__name">Jaime Strickland</h3>
+              <p class="master-card__role">Web Designer</p>
+              <ul class="master-card__skills">
+                <li class="chip">Gimp</li>
+                <li class="chip">Figma</li>
+                <li class="chip">Webflow</li>
+              </ul>
+            </li>
+          </ul>
+          <a class="pill-button" href="#join">View All<span class="pill-button__icon"><svg class="icon" width="12.02" height="12.02" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span></a>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="title">Why Choose <br>Masters in Me?</h2>
+            <p class="section-head__text section-head__text--medium">Unlock your true potential and discover a world of opportunities that align with your skills, interests, and aspirations</p>
+          </div>
+          <div class="features__scene">
+            <div class="features__circles" aria-hidden="true">
+              <img src="assets/decor/circle-1.svg" width="636" height="636" alt="">
+              <img src="assets/decor/circle-2.svg" width="532" height="532" alt="">
+              <img src="assets/decor/circle-3.svg" width="408" height="408" alt="">
+              <img src="assets/decor/circle-4.svg" width="286" height="286" alt="">
+            </div>
+            <img src="assets/decor/arrow-top.svg" width="75" height="46" alt="" class="features__arrow features__arrow--top">
+            <img src="assets/decor/arrow-bottom.svg" width="95" height="65" alt="" class="features__arrow features__arrow--bottom">
+            <figure class="features__video">
+              <!-- Add src="path/to/video.mp4" to play a real video -->
+              <video poster="assets/images/video/resume-poster.webp" autoplay muted loop playsinline aria-label="A candidate records a video resume"></video>
+              <figcaption class="features__caption">Video Resume</figcaption>
+            </figure>
+            <div class="features__column features__column--left">
+              <article class="feature">
+                <img src="assets/icons/showcase.svg" width="48" height="48" alt="">
+                <div>
+                  <h3 class="feature__title">Showcase Work</h3>
+                  <p class="feature__text">Showcase your project to stand <br>out among all</p>
+                </div>
+                <a class="small-button" href="#join">Add Work</a>
+              </article>
+              <article class="feature feature--row">
+                <img src="assets/icons/global-search.svg" width="48" height="48" alt="">
+                <div>
+                  <h3 class="feature__title">100K +</h3>
+                  <p class="feature__text">Worldwide Active&nbsp; Users</p>
+                </div>
+              </article>
+            </div>
+            <div class="features__column features__column--right">
+              <article class="feature feature--row">
+                <img src="assets/icons/networking.svg" width="48" height="48" alt="">
+                <h3 class="feature__title">Networking <br>Opportunities</h3>
+              </article>
+              <article class="feature">
+                <img src="assets/icons/resume.svg" width="48" height="48" alt="">
+                <div>
+                  <h3 class="feature__title">Resume Builder</h3>
+                  <p class="feature__text">Create a professional resume using our built-in resume builder.</p>
+                </div>
+                <a class="small-button" href="#join">Build Resume</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="clients" id="clients">
+        <div class="container">
+          <div class="section-head section-head--wide">
+            <h2 class="title">We are happy to work with incredible clients</h2>
+            <p class="section-head__text">Fortune 500 companies and renowned global brands place their trust in our products, solutions, and bespoke software development services.</p>
+          </div>
+          <div class="clients__logos">
+            <ul class="clients__row">
+              <li><img src="assets/logos/act.webp" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/rit.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/acdc.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/fsn.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/wib.webp" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/s-mark.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/gbt.webp" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/spotify.svg" width="60" height="60" alt="Spotify" loading="lazy"></li>
+            </ul>
+            <ul class="clients__row">
+              <li><img src="assets/logos/abbc.webp" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/mtv.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/bu.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/slash.webp" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/crp.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/ust.svg" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/gbt.webp" width="60" height="60" alt="" loading="lazy"></li>
+            </ul>
+            <ul class="clients__row">
+              <li><img src="assets/logos/dropbox.svg" width="60" height="60" alt="Dropbox" loading="lazy"></li>
+              <li><img src="assets/logos/tiktok-logo.svg" width="60" height="60" alt="TikTok" loading="lazy"></li>
+              <li><img src="assets/logos/twitter.svg" width="60" height="60" alt="Twitter" loading="lazy"></li>
+              <li><img src="assets/logos/discord.svg" width="60" height="60" alt="Discord" loading="lazy"></li>
+              <li><img src="assets/logos/vres.webp" width="60" height="60" alt="" loading="lazy"></li>
+              <li><img src="assets/logos/cng.webp" width="60" height="60" alt="" loading="lazy"></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="works" id="how-it-works">
+        <div class="container works__inner">
+          <div class="works__content">
+            <h2 class="title">How It Works</h2>
+            <ol class="works__steps">
+              <li class="step">
+                <span class="step__number" aria-hidden="true">01</span>
+                <div class="step__card">
+                  <span class="step__icon step__icon--blue"><img src="assets/icons/step-login.svg" width="24" height="24" alt=""></span>
+                  <div>
+                    <h3 class="step__title">Sign Up and create Account</h3>
+                    <p class="step__text">Fill out your details and showcase your skills.</p>
+                  </div>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__number" aria-hidden="true">02</span>
+                <div class="step__card">
+                  <span class="step__icon step__icon--orange"><img src="assets/icons/step-upload.svg" width="24" height="24" alt=""></span>
+                  <div>
+                    <h3 class="step__title">Upload Your Portfolio</h3>
+                    <p class="step__text">Add your resume, videos, and more.</p>
+                  </div>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__number" aria-hidden="true">03</span>
+                <div class="step__card">
+                  <span class="step__icon step__icon--purple"><img src="assets/icons/step-ticket.svg" width="24" height="24" alt=""></span>
+                  <div>
+                    <h3 class="step__title">Get Discovered</h3>
+                    <p class="step__text">Let employers find and contact you.</p>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="works__photos">
+            <img src="assets/images/works/laptop-man.webp" width="214" height="339" alt="A man works on a laptop at a desk" loading="lazy" class="works__photo works__photo--small">
+            <img src="assets/images/works/office-woman.webp" width="341" height="493" alt="A smiling woman at her office desk" loading="lazy" class="works__photo works__photo--large">
+            <div class="seekers">
+              <div class="seekers__avatars">
+                <img src="assets/images/avatars/seeker-1.webp" width="56" height="56" alt="">
+                <img src="assets/images/avatars/seeker-2.webp" width="56" height="56" alt="">
+                <img src="assets/images/avatars/seeker-3.webp" width="56" height="56" alt="">
+              </div>
+              <p class="seekers__text"><strong class="seekers__count">10K +</strong> Job Seekers</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="showcase" id="showcase" data-slider>
+        <div class="container showcase__head">
+          <h2 class="title">Top Talent portfolio Showcase</h2>
+          <div class="arrows">
+            <button class="arrow-button" type="button" aria-label="Previous talent" data-prev><svg class="icon" width="16" height="15.56" aria-hidden="true"><use href="#i-arrow-left"></use></svg></button>
+            <button class="arrow-button arrow-button--primary" type="button" aria-label="Next talent" data-next><svg class="icon" width="16" height="15.56" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+          </div>
+        </div>
+        <ul class="showcase__track" data-track>
+          <li class="talent">
+            <img src="assets/images/talents/floyd.webp" width="461" height="603" alt="" loading="lazy" class="talent__image">
+            <div class="talent__caption">
+              <h3 class="talent__name">Floyd Miles</h3>
+              <p class="talent__role">Graphics Designer</p>
+            </div>
+            <!-- data-video="path/to/video.mp4" plays a real video in the dialog -->
+            <button class="talent__play" type="button" aria-label="Open Floyd Miles's portfolio" data-video="" data-play><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-play"></use></svg></button>
+          </li>
+          <li class="talent is-active">
+            <img src="assets/images/talents/brooklyn.webp" width="461" height="603" alt="" loading="lazy" class="talent__image">
+            <div class="talent__caption">
+              <h3 class="talent__name">Brooklyn Simmons</h3>
+              <p class="talent__role">UIUX Designer</p>
+            </div>
+            <!-- data-video="path/to/video.mp4" plays a real video in the dialog -->
+            <button class="talent__play" type="button" aria-label="Open Brooklyn Simmons's portfolio" data-video="" data-play><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-play"></use></svg></button>
+          </li>
+          <li class="talent">
+            <img src="assets/images/talents/wade.webp" width="461" height="603" alt="" loading="lazy" class="talent__image">
+            <div class="talent__caption">
+              <h3 class="talent__name">Wade Warren</h3>
+              <p class="talent__role">Software Developer</p>
+            </div>
+            <!-- data-video="path/to/video.mp4" plays a real video in the dialog -->
+            <button class="talent__play" type="button" aria-label="Open Wade Warren's portfolio" data-video="" data-play><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-play"></use></svg></button>
+          </li>
+        </ul>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="container">
+          <h2 class="title">What our clients say</h2>
+          <div class="testimonials__grid">
+            <div class="testimonial" data-testimonials>
+              <div class="testimonial__slides" aria-live="polite">
+                <figure class="testimonial__slide is-active">
+                  <figcaption class="testimonial__author">Manuel Rikob <span>CEO of Intel</span></figcaption>
+                  <blockquote class="testimonial__quote">“Working with Master in me has been an incredibly painless and enjoyable experience.”</blockquote>
+                </figure>
+                <!-- Sample quotes: the design has one review, replace these with real ones -->
+                <figure class="testimonial__slide">
+                  <figcaption class="testimonial__author">Client name <span>Position</span></figcaption>
+                  <blockquote class="testimonial__quote">“The second client review goes here. Two or three short lines fit best.”</blockquote>
+                </figure>
+                <figure class="testimonial__slide">
+                  <figcaption class="testimonial__author">Client name <span>Position</span></figcaption>
+                  <blockquote class="testimonial__quote">“The third client review goes here. Two or three short lines fit best.”</blockquote>
+                </figure>
+              </div>
+              <div class="arrows">
+                <button class="arrow-button" type="button" aria-label="Previous review" data-prev><svg class="icon" width="16" height="15.56" aria-hidden="true"><use href="#i-arrow-left"></use></svg></button>
+                <button class="arrow-button arrow-button--primary" type="button" aria-label="Next review" data-next><svg class="icon" width="16" height="15.56" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+              </div>
+            </div>
+            <!-- Add src="path/to/video.mp4" to play a real video -->
+            <video class="testimonials__video" poster="assets/images/video/testimonial-poster.webp" autoplay muted loop playsinline aria-label="A smiling client shakes hands at a meeting"></video>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="container">
+          <h2 class="title">Frequently asked Questions</h2>
+          <div class="faq__grid" data-accordion>
+            <div class="faq__column">
+              <div class="faq-item" data-faq-item>
+                <h3 class="faq-item__title">
+                  <button class="faq-item__button" type="button" aria-expanded="false" aria-controls="faq-01">
+                    <span class="faq-item__number" aria-hidden="true">01</span>
+                    <span class="faq-item__question">How do I create an account on the job board?</span>
+                    <svg class="icon faq-item__icon" width="24" height="24" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  </button>
+                </h3>
+                <div class="faq-item__panel" id="faq-01">
+                  <div class="faq-item__inner">
+                    <p class="faq-item__answer">Press “Register Now” at the top of the page, enter your email and fill out your details. Your profile is ready as soon as you add your skills.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item" data-faq-item>
+                <h3 class="faq-item__title">
+                  <button class="faq-item__button" type="button" aria-expanded="false" aria-controls="faq-02">
+                    <span class="faq-item__number" aria-hidden="true">02</span>
+                    <span class="faq-item__question">How do I apply for a job through the platform?</span>
+                    <svg class="icon faq-item__icon" width="24" height="24" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  </button>
+                </h3>
+                <div class="faq-item__panel" id="faq-02">
+                  <div class="faq-item__inner">
+                    <p class="faq-item__answer">Open a vacancy on the partnered job board, attach your resume or video resume and send it. The employer receives your profile together with your portfolio.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item" data-faq-item>
+                <h3 class="faq-item__title">
+                  <button class="faq-item__button" type="button" aria-expanded="false" aria-controls="faq-03">
+                    <span class="faq-item__number" aria-hidden="true">03</span>
+                    <span class="faq-item__question">How can I track the status of my job applications?</span>
+                    <svg class="icon faq-item__icon" width="24" height="24" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  </button>
+                </h3>
+                <div class="faq-item__panel" id="faq-03">
+                  <div class="faq-item__inner">
+                    <p class="faq-item__answer">Every application is listed in your profile with its current status, so you can see when an employer has viewed it or replied.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="faq__column">
+              <div class="faq-item is-open" data-faq-item>
+                <h3 class="faq-item__title">
+                  <button class="faq-item__button" type="button" aria-expanded="true" aria-controls="faq-04">
+                    <span class="faq-item__number" aria-hidden="true">04</span>
+                    <span class="faq-item__question">How do I create an account on the job board?</span>
+                    <svg class="icon faq-item__icon" width="24" height="24" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  </button>
+                </h3>
+                <div class="faq-item__panel" id="faq-04">
+                  <div class="faq-item__inner">
+                    <p class="faq-item__answer">Use the search bar on the homepage to enter keywords related to your skills, job title, or preferred location. You can also use the advanced search filters to narrow down results by industry, job type (full-time, part-time, freelance), and experience level.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item" data-faq-item>
+                <h3 class="faq-item__title">
+                  <button class="faq-item__button" type="button" aria-expanded="false" aria-controls="faq-05">
+                    <span class="faq-item__number" aria-hidden="true">05</span>
+                    <span class="faq-item__question">Is there a cost to use the job board, and what features are free?</span>
+                    <svg class="icon faq-item__icon" width="24" height="24" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  </button>
+                </h3>
+                <div class="faq-item__panel" id="faq-05">
+                  <div class="faq-item__inner">
+                    <p class="faq-item__answer">See the Pricing page for what is included in the free plan and what is available in paid plans.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="join">
+        <div class="container">
+          <div class="cta__box">
+            <h2 class="cta__title">Join ambitious professionals and unlock your dream career today</h2>
+            <p class="cta__text">Unlock your true potential and discover a world of opportunities that align with your skills, interests, and aspirations</p>
+            <form class="cta__form" data-form>
+              <label class="field field--boxed">
+                <img src="assets/icons/mail.svg" width="24" height="24" alt="">
+                <span class="visually-hidden">Email</span>
+                <input class="field__control" type="email" name="email" placeholder="Your mail address" autocomplete="email" required>
+              </label>
+              <button class="button" type="submit">Join Us</button>
+              <p class="form-status" role="status" data-form-status></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__about">
+            <a class="logo logo--footer" href="#top" aria-label="Masters Hub, home">
+              <svg class="logo__mark" aria-hidden="true"><use href="#i-logo"></use></svg>
+              <span class="logo__name">Masters Hub</span>
+            </a>
+            <address class="footer__address">
+              <p><b>Corporate Head Office:</b> 3787 Jerry Dove Drive, Florence, <br>South Carolina, 29501, United States.</p>
+              <p class="footer__contacts">
+                <strong>Phone:</strong> <a href="tel:+18434967759">843-496-7759</a><br>
+                <strong>Fax:</strong> 02-222264303<br>
+                <strong>Email:</strong> <a href="mailto:info@mastershub.com">info@mastershub.com</a>
+              </p>
+            </address>
+          </div>
+          <nav class="footer__column" aria-label="Quick Links">
+            <h2 class="footer__title">Quick Links</h2>
+            <ul class="footer__links">
+              <li><a class="footer__link" href="#">Pricing</a></li>
+              <li><a class="footer__link" href="#masters">Jobs</a></li>
+              <li><a class="footer__link" href="#">Employeer</a></li>
+              <li><a class="footer__link" href="#">Careers</a></li>
+              <li><a class="footer__link" href="#contact">Contact Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer__column footer__column--compact" aria-label="Others">
+            <h2 class="footer__title">Others</h2>
+            <ul class="footer__links">
+              <li><a class="footer__link" href="#how-it-works">How it works</a></li>
+              <li><a class="footer__link" href="#">Terms and condition</a></li>
+              <li><a class="footer__link" href="#">Privacy Policy</a></li>
+              <li><a class="footer__link" href="#">About Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer__column footer__column--last" aria-label="About us">
+            <h2 class="footer__title">About us</h2>
+            <ul class="footer__links">
+              <li><a class="footer__link" href="#">Company milestone</a></li>
+              <li><a class="footer__link" href="#">Web mail</a></li>
+              <li><a class="footer__link" href="#">Board of Directors</a></li>
+              <li><a class="footer__link" href="#">Senior Management</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer__bottom">
+          <p>©2024 All rights reserved</p>
+          <ul class="social">
+            <li><a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" width="26" height="26" alt=""></a></li>
+            <li><a href="#" aria-label="Telegram"><img src="assets/icons/telegram.svg" width="26" height="26" alt=""></a></li>
+            <li><a href="#" aria-label="TikTok"><img src="assets/icons/tiktok.svg" width="26" height="26" alt=""></a></li>
+            <li><a href="#" aria-label="YouTube"><img src="assets/icons/youtube.svg" width="24" height="24" alt=""></a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="player" aria-label="Portfolio" data-player>
+      <button class="player__close" type="button" aria-label="Close" data-player-close><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+      <div class="player__media" data-player-media></div>
+      <p class="player__name" data-player-name></p>
+    </dialog>
+  </body>
+</html>

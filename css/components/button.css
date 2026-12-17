@@ -1,0 +1,137 @@
+.button {
+  flex-shrink: 0;
+  height: 56px;
+  padding-inline: 48px;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--primary-500);
+  border-radius: var(--radius-pill);
+  transition: background-color 0.2s, transform 0.16s var(--ease);
+}
+
+.button:hover {
+  background: var(--primary-400);
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.pill-button {
+  display: inline-flex;
+  gap: 16px;
+  align-items: center;
+  height: 48px;
+  padding: 3px 3px 3px 23px;
+  font-weight: 700;
+  color: var(--primary-500);
+  white-space: nowrap;
+  background: var(--white);
+  border: 1px solid var(--primary-200);
+  border-radius: var(--radius-pill);
+  transition: background-color 0.25s, color 0.25s, transform 0.16s var(--ease);
+}
+
+.pill-button__icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  color: var(--white);
+  background: var(--primary-500);
+  border-radius: 50%;
+}
+
+.pill-button__icon .icon {
+  transition: transform 0.3s var(--ease);
+}
+
+.pill-button:hover .icon {
+  transform: translate(2px, -2px);
+}
+
+.pill-button--glass {
+  color: var(--white);
+  background: rgb(255 255 255 / 0%);
+  border-color: var(--white);
+  backdrop-filter: blur(5px);
+}
+
+.pill-button--glass .pill-button__icon {
+  color: var(--primary-500);
+  background: var(--white);
+}
+
+.pill-button--glass:hover {
+  background: rgb(255 255 255 / 18%);
+}
+
+.small-button {
+  padding: 8px 24px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 18px;
+  color: var(--white);
+  background: var(--primary-400);
+  border-radius: var(--radius-pill);
+  transition: background-color 0.2s, transform 0.16s var(--ease);
+}
+
+.small-button:hover {
+  background: var(--primary-500);
+}
+
+.arrows {
+  display: flex;
+  gap: 16px;
+}
+
+.arrow-button {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  color: var(--primary-900);
+  background: var(--neutral-50);
+  border-radius: 50%;
+  transition: background-color 0.25s, color 0.25s, transform 0.16s var(--ease);
+}
+
+.arrow-button--primary,
+.arrow-button:not([aria-disabled="true"]):hover {
+  color: var(--white);
+  background: var(--primary-500);
+}
+
+.arrow-button[aria-disabled="true"] {
+  cursor: default;
+}
+
+.button:active,
+.pill-button:active,
+.small-button:active,
+.arrow-button:not([aria-disabled="true"]):active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 1024px) {
+  .pill-button--glass,
+  .pill-button--glass:hover {
+    color: var(--primary-500);
+    background: var(--white);
+    border-color: var(--primary-200);
+  }
+
+  .pill-button--glass .pill-button__icon {
+    color: var(--white);
+    background: var(--primary-500);
+  }
+}
+
+@media (max-width: 560px) {
+  .arrow-button {
+    width: 52px;
+    height: 52px;
+  }
+}

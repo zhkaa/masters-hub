@@ -1,0 +1,128 @@
+.footer {
+  padding-block: 316px 48px;
+  background: var(--surface) url("../../assets/decor/gradient-footer.webp") center bottom / 100% 705px no-repeat;
+}
+
+.footer__top {
+  display: flex;
+  gap: 32px;
+  justify-content: space-between;
+}
+
+.footer__address {
+  margin-top: 8px;
+  color: #282828;
+}
+
+.footer__address b {
+  font-weight: 700;
+}
+
+.footer__contacts {
+  margin-top: 24px;
+  line-height: 27px;
+}
+
+.footer__contacts strong {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.footer__column {
+  width: 132px;
+}
+
+.footer__column--compact {
+  width: 190px;
+}
+
+.footer__column--last {
+  width: 149px;
+}
+
+.footer__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--neutral-900);
+}
+
+.footer__links {
+  display: grid;
+  gap: 13px;
+  margin-top: 13px;
+}
+
+.footer__column--compact .footer__links {
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.footer__link,
+.footer__contacts a {
+  transition: color 0.2s;
+}
+
+.footer__link:hover,
+.footer__contacts a:hover {
+  color: var(--primary-500);
+}
+
+.footer__bottom {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 96px;
+  color: var(--primary-900);
+}
+
+.social {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.social a {
+  display: block;
+  transition: transform 0.3s var(--ease);
+}
+
+.social a:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 1100px) {
+  .footer__top {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .footer__about {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding-block: 260px 32px;
+  }
+
+  .footer__top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 20px;
+  }
+
+  .footer__about {
+    grid-column: 1 / -1;
+  }
+
+  .footer__column {
+    width: auto;
+  }
+
+  .footer__bottom {
+    margin-top: 56px;
+  }
+}

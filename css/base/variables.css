@@ -1,0 +1,42 @@
+/* Tokens from the Figma Style Guide */
+:root {
+  --primary-50: #e6f0ff;
+  --primary-200: #8ab9ff;
+  --primary-400: #3385ff;
+  --primary-500: #0066ff;
+  --primary-900: #002b6b;
+
+  --neutral-50: #edeef0;
+  --neutral-100: #c6cad1;
+  --neutral-200: #aab1ba;
+  --neutral-300: #848d9b;
+  --neutral-400: #6c7787;
+  --neutral-500: #475569;
+  --neutral-600: #414d60;
+  --neutral-700: #323c4b;
+  --neutral-800: #272f3a;
+  --neutral-900: #1e242c;
+
+  --white: #ffffff;
+  --surface: #fafafa;
+  --stroke: #e6e9ea;
+  --stroke-input: #ededed;
+
+  --tint-blue: #e1e9fe;
+  --tint-orange: #ffeed2;
+  --tint-purple: #f6e2ff;
+  --tint-yellow: #f3f0d1;
+  --tint-green: #ecf5d6;
+
+  --font-heading: "General Sans", "Segoe UI", sans-serif;
+  --font-body: "Manrope", "Segoe UI", sans-serif;
+
+  --radius-card: 20px;
+  --radius-pill: 100px;
+  --shadow-card: 10px 25px 100px rgb(0 43 107 / 25%);
+  --shadow-input: 8px 8px 56px rgb(0 0 0 / 5%);
+
+  --gutter: clamp(20px, 6.95vw, 100px);
+  --section-space: clamp(56px, 6.12vw, 88px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

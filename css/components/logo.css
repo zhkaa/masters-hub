@@ -1,0 +1,38 @@
+.logo {
+  --logo-size: 23px;
+
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  height: 53px;
+  color: var(--white);
+}
+
+.logo__mark {
+  width: calc(var(--logo-size) * 1.64);
+  height: calc(var(--logo-size) * 0.7293);
+}
+
+.logo__name {
+  font-family: var(--font-heading);
+  font-size: var(--logo-size);
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.logo--footer {
+  --logo-size: 27px;
+
+  width: max-content;
+  height: 55px;
+  color: var(--primary-500);
+}
+
+@media (max-width: 1024px) {
+  .logo:not(.logo--footer) {
+    color: var(--primary-900);
+  }
+}

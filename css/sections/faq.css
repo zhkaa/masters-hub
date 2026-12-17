@@ -1,0 +1,31 @@
+.faq {
+  padding-block: var(--section-space);
+  overflow-x: clip;
+}
+
+.faq__grid {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-top: 34.8px;
+}
+
+.faq__column {
+  display: grid;
+  flex: 1;
+  gap: 30px;
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .faq__grid {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .faq__column {
+    flex: none;
+    gap: 16px;
+    width: 100%;
+  }
+}
